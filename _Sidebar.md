@@ -1,1 +1,1 @@
-[设备信息表](https://gitee.com/sinocare-iot/Sinocare_Detection_SDK_Android/blob/master/app/assets/deviceInfo.json)
+a
